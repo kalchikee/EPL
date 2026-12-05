@@ -1104,6 +1104,97 @@
       "homeScore": 0,
       "awayScore": 2,
       "gradedAt": "2026-11-30T09:04:59.863642+00:00"
+    },
+    {
+      "date": "2026-12-01",
+      "gameId": "epl-2026-12-01-IPS-COV",
+      "home": "COV",
+      "away": "IPS",
+      "pickedTeam": "IPS",
+      "modelProb": 0.5995612215132927,
+      "actualWinner": "COV",
+      "correct": false,
+      "homeScore": 2,
+      "awayScore": 0,
+      "gradedAt": "2026-12-05T08:10:16.070743+00:00"
+    },
+    {
+      "date": "2026-12-01",
+      "gameId": "epl-2026-12-01-NFO-HUL",
+      "home": "HUL",
+      "away": "NFO",
+      "pickedTeam": "NFO",
+      "modelProb": 0.7270972222767207,
+      "actualWinner": "DRAW",
+      "correct": false,
+      "homeScore": 1,
+      "awayScore": 1,
+      "gradedAt": "2026-12-05T08:10:16.070769+00:00"
+    },
+    {
+      "date": "2026-12-01",
+      "gameId": "epl-2026-12-01-SUN-LIV",
+      "home": "LIV",
+      "away": "SUN",
+      "pickedTeam": "LIV",
+      "modelProb": 0.6269523892344584,
+      "actualWinner": "LIV",
+      "correct": true,
+      "homeScore": 2,
+      "awayScore": 1,
+      "gradedAt": "2026-12-05T08:10:16.070772+00:00"
+    },
+    {
+      "date": "2026-12-01",
+      "gameId": "epl-2026-12-01-BHA-BOU",
+      "home": "BOU",
+      "away": "BHA",
+      "pickedTeam": "BHA",
+      "modelProb": 0.7207192044317919,
+      "actualWinner": "DRAW",
+      "correct": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "gradedAt": "2026-12-05T08:10:16.070776+00:00"
+    },
+    {
+      "date": "2026-12-01",
+      "gameId": "epl-2026-12-01-ARS-BRE",
+      "home": "BRE",
+      "away": "ARS",
+      "pickedTeam": "ARS",
+      "modelProb": 0.757837126759165,
+      "actualWinner": "DRAW",
+      "correct": false,
+      "homeScore": 1,
+      "awayScore": 1,
+      "gradedAt": "2026-12-05T08:10:16.070779+00:00"
+    },
+    {
+      "date": "2026-12-01",
+      "gameId": "epl-2026-12-01-MUN-NEW",
+      "home": "NEW",
+      "away": "MUN",
+      "pickedTeam": "NEW",
+      "modelProb": 0.6606682228847758,
+      "actualWinner": "NEW",
+      "correct": true,
+      "homeScore": 2,
+      "awayScore": 1,
+      "gradedAt": "2026-12-05T08:10:16.070782+00:00"
+    },
+    {
+      "date": "2026-12-01",
+      "gameId": "epl-2026-12-01-FUL-TOT",
+      "home": "TOT",
+      "away": "FUL",
+      "pickedTeam": "FUL",
+      "modelProb": 0.6987595574137812,
+      "actualWinner": "DRAW",
+      "correct": false,
+      "homeScore": 1,
+      "awayScore": 1,
+      "gradedAt": "2026-12-05T08:10:16.070785+00:00"
     }
   ]
 }
