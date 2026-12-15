@@ -1299,6 +1299,71 @@
       "homeScore": 1,
       "awayScore": 1,
       "gradedAt": "2026-12-07T09:04:49.367667+00:00"
+    },
+    {
+      "date": "2026-12-12",
+      "gameId": "epl-2026-12-12-BRE-FUL",
+      "home": "FUL",
+      "away": "BRE",
+      "pickedTeam": "BRE",
+      "modelProb": 0.7133322033618159,
+      "actualWinner": "BRE",
+      "correct": true,
+      "homeScore": 0,
+      "awayScore": 2,
+      "gradedAt": "2026-12-15T05:56:05.776635+00:00"
+    },
+    {
+      "date": "2026-12-12",
+      "gameId": "epl-2026-12-12-NEW-IPS",
+      "home": "IPS",
+      "away": "NEW",
+      "pickedTeam": "NEW",
+      "modelProb": 0.8103580651915963,
+      "actualWinner": "NEW",
+      "correct": true,
+      "homeScore": 0,
+      "awayScore": 3,
+      "gradedAt": "2026-12-15T05:56:05.776656+00:00"
+    },
+    {
+      "date": "2026-12-12",
+      "gameId": "epl-2026-12-12-NFO-SUN",
+      "home": "SUN",
+      "away": "NFO",
+      "pickedTeam": "NFO",
+      "modelProb": 0.8103580651915963,
+      "actualWinner": "DRAW",
+      "correct": false,
+      "homeScore": 2,
+      "awayScore": 2,
+      "gradedAt": "2026-12-15T05:56:05.776662+00:00"
+    },
+    {
+      "date": "2026-12-12",
+      "gameId": "epl-2026-12-12-AVL-COV",
+      "home": "COV",
+      "away": "AVL",
+      "pickedTeam": "AVL",
+      "modelProb": 0.7133322033618159,
+      "actualWinner": "AVL",
+      "correct": true,
+      "homeScore": 0,
+      "awayScore": 6,
+      "gradedAt": "2026-12-15T05:56:05.776665+00:00"
+    },
+    {
+      "date": "2026-12-12",
+      "gameId": "epl-2026-12-12-MUN-CRY",
+      "home": "CRY",
+      "away": "MUN",
+      "pickedTeam": "MUN",
+      "modelProb": 0.7346685044561652,
+      "actualWinner": "CRY",
+      "correct": false,
+      "homeScore": 2,
+      "awayScore": 1,
+      "gradedAt": "2026-12-15T05:56:05.776668+00:00"
     }
   ]
 }
