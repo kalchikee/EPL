@@ -1,0 +1,216 @@
+{
+  "sport": "EPL",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T13:53:47.898Z",
+  "picks": [
+    {
+      "gameId": "epl-2026-12-19-BOU-ARS",
+      "home": "ARS",
+      "away": "BOU",
+      "pickedTeam": "ARS",
+      "pickedSide": "home",
+      "modelProb": 0.6141437097813875,
+      "confidenceTier": "high_conviction",
+      "extra": {
+        "matchId": "401878746",
+        "gameweek": 19,
+        "season": 2026,
+        "venue": "Emirates Stadium",
+        "drawProb": 0.0423421082189589,
+        "expectedScore": "2-0",
+        "over_2_5_prob": 0.5784937468124629,
+        "btts_prob": 0.3778216710696696
+      }
+    },
+    {
+      "gameId": "epl-2026-12-19-NFO-SUN",
+      "home": "SUN",
+      "away": "NFO",
+      "pickedTeam": "NFO",
+      "pickedSide": "away",
+      "modelProb": 0.7906295754026353,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401878741",
+        "gameweek": 19,
+        "season": 2026,
+        "venue": "Stadium of Light",
+        "drawProb": 0.019033674963396776,
+        "expectedScore": "0-0",
+        "over_2_5_prob": 0.26869272993748383,
+        "btts_prob": 0.36424368223718623
+      }
+    },
+    {
+      "gameId": "epl-2026-12-19-AVL-COV",
+      "home": "COV",
+      "away": "AVL",
+      "pickedTeam": "AVL",
+      "pickedSide": "away",
+      "modelProb": 0.6885664907184724,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401879208",
+        "gameweek": 19,
+        "season": 2026,
+        "venue": "Coventry Building Society Arena",
+        "drawProb": 0.04906247722564054,
+        "expectedScore": "1-1",
+        "over_2_5_prob": 0.6538259246760032,
+        "btts_prob": 0.6618849720723216
+      }
+    },
+    {
+      "gameId": "epl-2026-12-19-NEW-BRE",
+      "home": "BRE",
+      "away": "NEW",
+      "pickedTeam": "NEW",
+      "pickedSide": "away",
+      "modelProb": 0.7395051967835862,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401879203",
+        "gameweek": 19,
+        "season": 2026,
+        "venue": "Gtech Community Stadium",
+        "drawProb": 0.019803698490136714,
+        "expectedScore": "2-0",
+        "over_2_5_prob": 0.6031999008272448,
+        "btts_prob": 0.4619645252709307
+      }
+    },
+    {
+      "gameId": "epl-2026-12-19-COV-BOU",
+      "home": "BOU",
+      "away": "COV",
+      "pickedTeam": "COV",
+      "pickedSide": "away",
+      "modelProb": 0.7906295754026353,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401878740",
+        "gameweek": 19,
+        "season": 2026,
+        "venue": "Vitality Stadium",
+        "drawProb": 0.019033674963396776,
+        "expectedScore": "3-0",
+        "over_2_5_prob": 0.7462527459605667,
+        "btts_prob": 0.5449689389479155
+      }
+    },
+    {
+      "gameId": "epl-2026-12-19-FUL-LEE",
+      "home": "LEE",
+      "away": "FUL",
+      "pickedTeam": "FUL",
+      "pickedSide": "away",
+      "modelProb": 0.7906295754026353,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401879201",
+        "gameweek": 19,
+        "season": 2026,
+        "venue": "Elland Road",
+        "drawProb": 0.019033674963396776,
+        "expectedScore": "1-0",
+        "over_2_5_prob": 0.36013506956596886,
+        "btts_prob": 0.305329650553438
+      }
+    },
+    {
+      "gameId": "epl-2026-12-19-HUL-CRY",
+      "home": "CRY",
+      "away": "HUL",
+      "pickedTeam": "HUL",
+      "pickedSide": "away",
+      "modelProb": 0.7133322033618159,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401879199",
+        "gameweek": 19,
+        "season": 2026,
+        "venue": "Etihad Stadium",
+        "drawProb": 0.039325503680645725,
+        "expectedScore": "1-1",
+        "over_2_5_prob": 0.596297772106011,
+        "btts_prob": 0.6072229323840141
+      }
+    },
+    {
+      "gameId": "epl-2026-12-19-IPS-BHA",
+      "home": "BHA",
+      "away": "IPS",
+      "pickedTeam": "IPS",
+      "pickedSide": "away",
+      "modelProb": 0.6423732772716655,
+      "confidenceTier": "high_conviction",
+      "extra": {
+        "matchId": "401878739",
+        "gameweek": 19,
+        "season": 2026,
+        "venue": "American Express Stadium",
+        "drawProb": 0.018920812894183604,
+        "expectedScore": "3-0",
+        "over_2_5_prob": 0.8196422263073057,
+        "btts_prob": 0.37551736528014673
+      }
+    },
+    {
+      "gameId": "epl-2026-12-19-EVE-NFO",
+      "home": "NFO",
+      "away": "EVE",
+      "pickedTeam": "EVE",
+      "pickedSide": "away",
+      "modelProb": 0.6854621395850176,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401879198",
+        "gameweek": 19,
+        "season": 2026,
+        "venue": "The City Ground",
+        "drawProb": 0.021490164376178927,
+        "expectedScore": "1-1",
+        "over_2_5_prob": 0.38432145104152027,
+        "btts_prob": 0.44235074899546867
+      }
+    },
+    {
+      "gameId": "epl-2026-12-19-CRY-SUN",
+      "home": "SUN",
+      "away": "CRY",
+      "pickedTeam": "CRY",
+      "pickedSide": "away",
+      "modelProb": 0.7395051967835862,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401878738",
+        "gameweek": 19,
+        "season": 2026,
+        "venue": "Stadium of Light",
+        "drawProb": 0.019803698490136714,
+        "expectedScore": "1-1",
+        "over_2_5_prob": 0.5840463141148574,
+        "btts_prob": 0.5934635307595996
+      }
+    },
+    {
+      "gameId": "epl-2026-12-19-MUN-ARS",
+      "home": "ARS",
+      "away": "MUN",
+      "pickedTeam": "ARS",
+      "pickedSide": "home",
+      "modelProb": 0.6606682228847758,
+      "confidenceTier": "high_conviction",
+      "extra": {
+        "matchId": "401879204",
+        "gameweek": 19,
+        "season": 2026,
+        "venue": "Emirates Stadium",
+        "drawProb": 0.020347340573352718,
+        "expectedScore": "3-0",
+        "over_2_5_prob": 0.8117393279341375,
+        "btts_prob": 0.40349062315195544
+      }
+    }
+  ]
+}
