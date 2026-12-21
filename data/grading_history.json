@@ -1364,6 +1364,97 @@
       "homeScore": 2,
       "awayScore": 1,
       "gradedAt": "2026-12-15T05:56:05.776668+00:00"
+    },
+    {
+      "date": "2026-12-19",
+      "gameId": "epl-2026-12-19-NEW-BRE",
+      "home": "BRE",
+      "away": "NEW",
+      "pickedTeam": "NEW",
+      "modelProb": 0.7395051967835862,
+      "actualWinner": "NEW",
+      "correct": true,
+      "homeScore": 1,
+      "awayScore": 4,
+      "gradedAt": "2026-12-21T18:26:42.007712+00:00"
+    },
+    {
+      "date": "2026-12-19",
+      "gameId": "epl-2026-12-19-COV-BOU",
+      "home": "BOU",
+      "away": "COV",
+      "pickedTeam": "COV",
+      "modelProb": 0.7906295754026353,
+      "actualWinner": "DRAW",
+      "correct": false,
+      "homeScore": 1,
+      "awayScore": 1,
+      "gradedAt": "2026-12-21T18:26:42.007737+00:00"
+    },
+    {
+      "date": "2026-12-19",
+      "gameId": "epl-2026-12-19-FUL-LEE",
+      "home": "LEE",
+      "away": "FUL",
+      "pickedTeam": "FUL",
+      "modelProb": 0.7906295754026353,
+      "actualWinner": "LEE",
+      "correct": false,
+      "homeScore": 3,
+      "awayScore": 0,
+      "gradedAt": "2026-12-21T18:26:42.007741+00:00"
+    },
+    {
+      "date": "2026-12-19",
+      "gameId": "epl-2026-12-19-IPS-BHA",
+      "home": "BHA",
+      "away": "IPS",
+      "pickedTeam": "IPS",
+      "modelProb": 0.6423732772716655,
+      "actualWinner": "BHA",
+      "correct": false,
+      "homeScore": 4,
+      "awayScore": 0,
+      "gradedAt": "2026-12-21T18:26:42.007746+00:00"
+    },
+    {
+      "date": "2026-12-19",
+      "gameId": "epl-2026-12-19-EVE-NFO",
+      "home": "NFO",
+      "away": "EVE",
+      "pickedTeam": "EVE",
+      "modelProb": 0.6854621395850176,
+      "actualWinner": "NFO",
+      "correct": false,
+      "homeScore": 2,
+      "awayScore": 1,
+      "gradedAt": "2026-12-21T18:26:42.007750+00:00"
+    },
+    {
+      "date": "2026-12-19",
+      "gameId": "epl-2026-12-19-CRY-SUN",
+      "home": "SUN",
+      "away": "CRY",
+      "pickedTeam": "CRY",
+      "modelProb": 0.7395051967835862,
+      "actualWinner": "DRAW",
+      "correct": false,
+      "homeScore": 2,
+      "awayScore": 2,
+      "gradedAt": "2026-12-21T18:26:42.007752+00:00"
+    },
+    {
+      "date": "2026-12-19",
+      "gameId": "epl-2026-12-19-MUN-ARS",
+      "home": "ARS",
+      "away": "MUN",
+      "pickedTeam": "ARS",
+      "modelProb": 0.6606682228847758,
+      "actualWinner": "ARS",
+      "correct": true,
+      "homeScore": 3,
+      "awayScore": 2,
+      "gradedAt": "2026-12-21T18:26:42.007756+00:00"
     }
   ]
 }
