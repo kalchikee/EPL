@@ -1455,6 +1455,84 @@
       "homeScore": 3,
       "awayScore": 2,
       "gradedAt": "2026-12-21T18:26:42.007756+00:00"
+    },
+    {
+      "date": "2026-12-26",
+      "gameId": "epl-2026-12-26-BHA-FUL",
+      "home": "FUL",
+      "away": "BHA",
+      "pickedTeam": "BHA",
+      "modelProb": 0.8859405093087952,
+      "actualWinner": "BHA",
+      "correct": true,
+      "homeScore": 0,
+      "awayScore": 4,
+      "gradedAt": "2026-12-28T19:37:39.010188+00:00"
+    },
+    {
+      "date": "2026-12-26",
+      "gameId": "epl-2026-12-26-BRE-IPS",
+      "home": "IPS",
+      "away": "BRE",
+      "pickedTeam": "BRE",
+      "modelProb": 0.7067310772542638,
+      "actualWinner": "DRAW",
+      "correct": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "gradedAt": "2026-12-28T19:37:39.010207+00:00"
+    },
+    {
+      "date": "2026-12-26",
+      "gameId": "epl-2026-12-26-LIV-HUL",
+      "home": "HUL",
+      "away": "LIV",
+      "pickedTeam": "LIV",
+      "modelProb": 0.7906295754026353,
+      "actualWinner": "DRAW",
+      "correct": false,
+      "homeScore": 1,
+      "awayScore": 1,
+      "gradedAt": "2026-12-28T19:37:39.010212+00:00"
+    },
+    {
+      "date": "2026-12-26",
+      "gameId": "epl-2026-12-26-CHE-COV",
+      "home": "COV",
+      "away": "CHE",
+      "pickedTeam": "CHE",
+      "modelProb": 0.8103580651915963,
+      "actualWinner": "CHE",
+      "correct": true,
+      "homeScore": 1,
+      "awayScore": 3,
+      "gradedAt": "2026-12-28T19:37:39.010215+00:00"
+    },
+    {
+      "date": "2026-12-26",
+      "gameId": "epl-2026-12-26-NFO-MUN",
+      "home": "MUN",
+      "away": "NFO",
+      "pickedTeam": "NFO",
+      "modelProb": 0.7271291559050455,
+      "actualWinner": "MAN",
+      "correct": false,
+      "homeScore": 2,
+      "awayScore": 0,
+      "gradedAt": "2026-12-28T19:37:39.010218+00:00"
+    },
+    {
+      "date": "2026-12-26",
+      "gameId": "epl-2026-12-26-ARS-CRY",
+      "home": "CRY",
+      "away": "ARS",
+      "pickedTeam": "ARS",
+      "modelProb": 0.8998371335504887,
+      "actualWinner": "DRAW",
+      "correct": false,
+      "homeScore": 1,
+      "awayScore": 1,
+      "gradedAt": "2026-12-28T19:37:39.010220+00:00"
     }
   ]
 }
