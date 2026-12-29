@@ -1,0 +1,349 @@
+{
+  "sport": "EPL",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T17:36:09.125Z",
+  "picks": [
+    {
+      "gameId": "epl-2026-12-29-CHE-COV",
+      "home": "COV",
+      "away": "CHE",
+      "pickedTeam": "CHE",
+      "pickedSide": "away",
+      "modelProb": 0.7526382929374927,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401878736",
+        "gameweek": 21,
+        "season": 2026,
+        "venue": "Coventry Building Society Arena",
+        "drawProb": 0.045807723530093936,
+        "expectedScore": "1-2",
+        "over_2_5_prob": 0.7587214246611629,
+        "btts_prob": 0.7321881375283953
+      }
+    },
+    {
+      "gameId": "epl-2026-12-29-NFO-MUN",
+      "home": "MUN",
+      "away": "NFO",
+      "pickedTeam": "NFO",
+      "pickedSide": "away",
+      "modelProb": 0.7271291559050455,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401879195",
+        "gameweek": 21,
+        "season": 2026,
+        "venue": "Old Trafford",
+        "drawProb": 0.020744567094938063,
+        "expectedScore": "1-1",
+        "over_2_5_prob": 0.5635710148789383,
+        "btts_prob": 0.5855923096089726
+      }
+    },
+    {
+      "gameId": "epl-2026-12-29-ARS-CRY",
+      "home": "CRY",
+      "away": "ARS",
+      "pickedTeam": "ARS",
+      "pickedSide": "away",
+      "modelProb": 0.8998371335504887,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401878735",
+        "gameweek": 21,
+        "season": 2026,
+        "venue": "Selhurst Park",
+        "drawProb": 0.020765472312703582,
+        "expectedScore": "1-2",
+        "over_2_5_prob": 0.6581777247789845,
+        "btts_prob": 0.6071921837554609
+      }
+    },
+    {
+      "gameId": "epl-2026-12-29-BHA-TOT",
+      "home": "TOT",
+      "away": "BHA",
+      "pickedTeam": "BHA",
+      "pickedSide": "away",
+      "modelProb": 0.7017897646662014,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401879186",
+        "gameweek": 21,
+        "season": 2026,
+        "venue": "Tottenham Hotspur Stadium",
+        "drawProb": 0.04697931482476225,
+        "expectedScore": "0-0",
+        "over_2_5_prob": 0.2605601443047333,
+        "btts_prob": 0.32693089219152127
+      }
+    },
+    {
+      "gameId": "epl-2026-12-29-CRY-EVE",
+      "home": "EVE",
+      "away": "CRY",
+      "pickedTeam": "CRY",
+      "pickedSide": "away",
+      "modelProb": 0.652895416591578,
+      "confidenceTier": "high_conviction",
+      "extra": {
+        "matchId": "401879192",
+        "gameweek": 21,
+        "season": 2026,
+        "venue": "Hill Dickinson Stadium",
+        "drawProb": 0.020469153601249474,
+        "expectedScore": "2-1",
+        "over_2_5_prob": 0.6841490592471353,
+        "btts_prob": 0.6189989252060909
+      }
+    },
+    {
+      "gameId": "epl-2026-12-29-BOU-CRY",
+      "home": "CRY",
+      "away": "BOU",
+      "pickedTeam": "BOU",
+      "pickedSide": "away",
+      "modelProb": 0.635940543579151,
+      "confidenceTier": "high_conviction",
+      "extra": {
+        "matchId": "401879193",
+        "gameweek": 21,
+        "season": 2026,
+        "venue": "Selhurst Park",
+        "drawProb": 0.03932385969958035,
+        "expectedScore": "1-1",
+        "over_2_5_prob": 0.6677712689653243,
+        "btts_prob": 0.6870976661586191
+      }
+    },
+    {
+      "gameId": "epl-2026-12-29-ARS-FUL",
+      "home": "FUL",
+      "away": "ARS",
+      "pickedTeam": "ARS",
+      "pickedSide": "away",
+      "modelProb": 0.9023613462255761,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401879191",
+        "gameweek": 21,
+        "season": 2026,
+        "venue": "Craven Cottage",
+        "drawProb": 0.020242159928844004,
+        "expectedScore": "0-1",
+        "over_2_5_prob": 0.40323239762038593,
+        "btts_prob": 0.4211409253883252
+      }
+    },
+    {
+      "gameId": "epl-2026-12-29-NFO-NEW",
+      "home": "NEW",
+      "away": "NFO",
+      "pickedTeam": "NFO",
+      "pickedSide": "away",
+      "modelProb": 0.7019948862527966,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401879187",
+        "gameweek": 21,
+        "season": 2026,
+        "venue": "St. James' Park",
+        "drawProb": 0.04087462983681657,
+        "expectedScore": "2-0",
+        "over_2_5_prob": 0.5399780965387883,
+        "btts_prob": 0.4704250062544528
+      }
+    },
+    {
+      "gameId": "epl-2026-12-29-LIV-AVL",
+      "home": "AVL",
+      "away": "LIV",
+      "pickedTeam": "LIV",
+      "pickedSide": "away",
+      "modelProb": 0.7067622253318708,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401879194",
+        "gameweek": 21,
+        "season": 2026,
+        "venue": "Villa Park",
+        "drawProb": 0.04022678278568752,
+        "expectedScore": "1-1",
+        "over_2_5_prob": 0.5389571362019673,
+        "btts_prob": 0.5652990842321641
+      }
+    },
+    {
+      "gameId": "epl-2026-12-29-CHE-IPS",
+      "home": "IPS",
+      "away": "CHE",
+      "pickedTeam": "CHE",
+      "pickedSide": "away",
+      "modelProb": 0.8782963382364836,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401879189",
+        "gameweek": 21,
+        "season": 2026,
+        "venue": "Portman Road",
+        "drawProb": 0.04085830165351328,
+        "expectedScore": "1-1",
+        "over_2_5_prob": 0.7694948400527806,
+        "btts_prob": 0.7558598905376076
+      }
+    },
+    {
+      "gameId": "epl-2026-12-29-EVE-LEE",
+      "home": "LEE",
+      "away": "EVE",
+      "pickedTeam": "EVE",
+      "pickedSide": "away",
+      "modelProb": 0.7271291559050455,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401879182",
+        "gameweek": 21,
+        "season": 2026,
+        "venue": "Elland Road",
+        "drawProb": 0.020744567094938063,
+        "expectedScore": "2-0",
+        "over_2_5_prob": 0.4285905456020377,
+        "btts_prob": 0.3375178342474458
+      }
+    },
+    {
+      "gameId": "epl-2026-12-29-IPS-ARS",
+      "home": "ARS",
+      "away": "IPS",
+      "pickedTeam": "ARS",
+      "pickedSide": "home",
+      "modelProb": 0.6269523892344584,
+      "confidenceTier": "high_conviction",
+      "extra": {
+        "matchId": "401879185",
+        "gameweek": 21,
+        "season": 2026,
+        "venue": "Emirates Stadium",
+        "drawProb": 0.022369042035649194,
+        "expectedScore": "3-0",
+        "over_2_5_prob": 0.7991825079950327,
+        "btts_prob": 0.3797349506127933
+      }
+    },
+    {
+      "gameId": "epl-2026-12-29-CRY-BRE",
+      "home": "BRE",
+      "away": "CRY",
+      "pickedTeam": "CRY",
+      "pickedSide": "away",
+      "modelProb": 0.6423732772716655,
+      "confidenceTier": "high_conviction",
+      "extra": {
+        "matchId": "401879184",
+        "gameweek": 21,
+        "season": 2026,
+        "venue": "Gtech Community Stadium",
+        "drawProb": 0.018920812894183604,
+        "expectedScore": "3-0",
+        "over_2_5_prob": 0.8503564627982697,
+        "btts_prob": 0.5154015543758371
+      }
+    },
+    {
+      "gameId": "epl-2026-12-29-FUL-NFO",
+      "home": "NFO",
+      "away": "FUL",
+      "pickedTeam": "FUL",
+      "pickedSide": "away",
+      "modelProb": 0.7207192044317919,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401879179",
+        "gameweek": 21,
+        "season": 2026,
+        "venue": "The City Ground",
+        "drawProb": 0.021228456566900058,
+        "expectedScore": "1-0",
+        "over_2_5_prob": 0.3915050360452859,
+        "btts_prob": 0.3993457122985635
+      }
+    },
+    {
+      "gameId": "epl-2026-12-29-HUL-SUN",
+      "home": "SUN",
+      "away": "HUL",
+      "pickedTeam": "HUL",
+      "pickedSide": "away",
+      "modelProb": 0.7271291559050455,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401879178",
+        "gameweek": 21,
+        "season": 2026,
+        "venue": "Stadium of Light",
+        "drawProb": 0.020744567094938063,
+        "expectedScore": "1-1",
+        "over_2_5_prob": 0.3318856693044082,
+        "btts_prob": 0.4222370729169615
+      }
+    },
+    {
+      "gameId": "epl-2026-12-29-AVL-BOU",
+      "home": "BOU",
+      "away": "AVL",
+      "pickedTeam": "AVL",
+      "pickedSide": "away",
+      "modelProb": 0.8782963382364836,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401878729",
+        "gameweek": 21,
+        "season": 2026,
+        "venue": "Vitality Stadium",
+        "drawProb": 0.04085830165351328,
+        "expectedScore": "1-1",
+        "over_2_5_prob": 0.5951618820526853,
+        "btts_prob": 0.6297776576411998
+      }
+    },
+    {
+      "gameId": "epl-2026-12-29-NEW-CHE",
+      "home": "CHE",
+      "away": "NEW",
+      "pickedTeam": "NEW",
+      "pickedSide": "away",
+      "modelProb": 0.6892622575225295,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401879183",
+        "gameweek": 21,
+        "season": 2026,
+        "venue": "Stamford Bridge",
+        "drawProb": 0.042621047808156405,
+        "expectedScore": "2-1",
+        "over_2_5_prob": 0.7772685583838288,
+        "btts_prob": 0.7266746116805842
+      }
+    },
+    {
+      "gameId": "epl-2026-12-29-TOT-CRY",
+      "home": "CRY",
+      "away": "TOT",
+      "pickedTeam": "TOT",
+      "pickedSide": "away",
+      "modelProb": 0.7395051967835862,
+      "confidenceTier": "extreme",
+      "extra": {
+        "matchId": "401879180",
+        "gameweek": 21,
+        "season": 2026,
+        "venue": "Etihad Stadium",
+        "drawProb": 0.019803698490136714,
+        "expectedScore": "1-1",
+        "over_2_5_prob": 0.4997590810223199,
+        "btts_prob": 0.5615997473640522
+      }
+    }
+  ]
+}
