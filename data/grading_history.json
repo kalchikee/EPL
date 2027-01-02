@@ -1533,6 +1533,97 @@
       "homeScore": 1,
       "awayScore": 1,
       "gradedAt": "2026-12-28T19:37:39.010220+00:00"
+    },
+    {
+      "date": "2026-12-29",
+      "gameId": "epl-2026-12-29-BHA-TOT",
+      "home": "TOT",
+      "away": "BHA",
+      "pickedTeam": "BHA",
+      "modelProb": 0.7017897646662014,
+      "actualWinner": "DRAW",
+      "correct": false,
+      "homeScore": 1,
+      "awayScore": 1,
+      "gradedAt": "2027-01-02T15:09:35.690126+00:00"
+    },
+    {
+      "date": "2026-12-29",
+      "gameId": "epl-2026-12-29-BOU-CRY",
+      "home": "CRY",
+      "away": "BOU",
+      "pickedTeam": "BOU",
+      "modelProb": 0.635940543579151,
+      "actualWinner": "BOU",
+      "correct": true,
+      "homeScore": 0,
+      "awayScore": 2,
+      "gradedAt": "2027-01-02T15:09:35.690149+00:00"
+    },
+    {
+      "date": "2026-12-29",
+      "gameId": "epl-2026-12-29-ARS-FUL",
+      "home": "FUL",
+      "away": "ARS",
+      "pickedTeam": "ARS",
+      "modelProb": 0.9023613462255761,
+      "actualWinner": "ARS",
+      "correct": true,
+      "homeScore": 1,
+      "awayScore": 2,
+      "gradedAt": "2027-01-02T15:09:35.690152+00:00"
+    },
+    {
+      "date": "2026-12-29",
+      "gameId": "epl-2026-12-29-NFO-NEW",
+      "home": "NEW",
+      "away": "NFO",
+      "pickedTeam": "NFO",
+      "modelProb": 0.7019948862527966,
+      "actualWinner": "DRAW",
+      "correct": false,
+      "homeScore": 2,
+      "awayScore": 2,
+      "gradedAt": "2027-01-02T15:09:35.690155+00:00"
+    },
+    {
+      "date": "2026-12-29",
+      "gameId": "epl-2026-12-29-LIV-AVL",
+      "home": "AVL",
+      "away": "LIV",
+      "pickedTeam": "LIV",
+      "modelProb": 0.7067622253318708,
+      "actualWinner": "LIV",
+      "correct": true,
+      "homeScore": 2,
+      "awayScore": 5,
+      "gradedAt": "2027-01-02T15:09:35.690158+00:00"
+    },
+    {
+      "date": "2026-12-29",
+      "gameId": "epl-2026-12-29-CHE-IPS",
+      "home": "IPS",
+      "away": "CHE",
+      "pickedTeam": "CHE",
+      "modelProb": 0.8782963382364836,
+      "actualWinner": "CHE",
+      "correct": true,
+      "homeScore": 0,
+      "awayScore": 4,
+      "gradedAt": "2027-01-02T15:09:35.690161+00:00"
+    },
+    {
+      "date": "2026-12-29",
+      "gameId": "epl-2026-12-29-EVE-LEE",
+      "home": "LEE",
+      "away": "EVE",
+      "pickedTeam": "EVE",
+      "modelProb": 0.7271291559050455,
+      "actualWinner": "LEE",
+      "correct": false,
+      "homeScore": 3,
+      "awayScore": 1,
+      "gradedAt": "2027-01-02T15:09:35.690163+00:00"
     }
   ]
 }
